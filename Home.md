@@ -1,7 +1,7 @@
 [![Build Status](https://travis-ci.com/DiscipleTools/disciple-tools-metrics-export.svg?branch=master)](https://travis-ci.com/DiscipleTools/disciple-tools-metrics-export)
 
 # Disciple Tools Metrics Export
-This plugin enables a Disciple Tools system to export telemetry data in a secure manner to visualization systems.
+This plugin enables a Disciple Tools system to export telemetry data in a secure manner to visualization systems. The key to this plugin is that it is expandable to serve other kinds of exports beyond the default export.
 
 ![one time link](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-metrics-export/master/documentation/metrics-export-step-1.png)
 
@@ -9,23 +9,25 @@ This plugin enables a Disciple Tools system to export telemetry data in a secure
 
 ## Step 1 (Create or Manage Configuration)
 
+This first column configures both new and already configured exports. In this column you can name, duplicate, update, and delete configurations.
+
 ![one time link](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-metrics-export/master/documentation/metrics-export-step-1.png)
 
 
 
-## Step 2
+## Step 2 (Select Data Types)
 
 ![one time link](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-metrics-export/master/documentation/metrics-export-step-2.png)
 
 
 
-## Step 3
+## Step 3 (Select Locations & Levels) 
 
 ![one time link](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-metrics-export/master/documentation/metrics-export-step-3.png)
 
 
 
-## Step 4
+## Step 4 (Export)
 
 ![one time link](https://raw.githubusercontent.com/DiscipleTools/disciple-tools-metrics-export/master/documentation/metrics-export-step-4.png)
 
