@@ -15,3 +15,8 @@ Add this as a new plugin.
 5. Match queries to formats you have defined
 6. Set columns
 
+```
+public $token = 'contacts_list';
+public $label = 'Contacts List';
+```
+
