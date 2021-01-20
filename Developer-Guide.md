@@ -5,8 +5,7 @@
 
 ### Code Examples
 
-Add this as a new plugin. 
-
+1. Download the example code file.
 1. Define the plugin title above.
 1. Refactor the classes.
 2. Change $token
