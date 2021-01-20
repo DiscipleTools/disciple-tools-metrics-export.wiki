@@ -1,9 +1,9 @@
-### Overview
+## Overview
 
 [View the example code](https://github.com/DiscipleTools/disciple-tools-metrics-export/blob/master/samples/format-plugin-template.php)
 
 
-### Code Examples
+## Code Examples
 
 1. Download the example code file.
 1. Define the plugin title above.
