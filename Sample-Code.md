@@ -1,4 +1,4 @@
-You can find this sample file in ```/sample/format-plugin-template.php```
+You can find this sample file in ```/sample/format-plugin-template.php``` [view](https://github.com/DiscipleTools/disciple-tools-metrics-export/blob/master/samples/format-plugin-template.php)
 
 ---
 
