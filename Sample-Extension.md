@@ -1,5 +1,7 @@
 You can find this sample file in ```/sample/format-plugin-template.php```
 
+---
+
 ```
 <?php
 /**
