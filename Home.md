@@ -4,7 +4,7 @@ This plugin enables a Disciple Tools system to export telemetry data in a secure
 
 1. [Create Configuration for Export](Create-Configuration-for-Export)
 1. [Developer Guide](Developer-Guide)
-1. [Sample Extension](Sample-Code)
+1. [Sample Code](Sample-Code)
 
 ---
 
