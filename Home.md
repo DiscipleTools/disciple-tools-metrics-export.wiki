@@ -10,7 +10,7 @@ This plugin enables a Disciple Tools system to export telemetry data in a secure
 
 ### Video Walk-through
 
-[![Alt text](https://img.youtube.com/vi/ylYhsEUYQwc/maxresdefault.jpg)](https://www.youtube.com/watch?v=ylYhsEUYQwc)
-[View Video](https://www.youtube.com/watch?v=ylYhsEUYQwc)
+[![Alt text](https://img.youtube.com/vi/3FUMFARnPwY/maxresdefault.jpg)](https://www.youtube.com/watch?v=3FUMFARnPwY)
+[View Video](https://www.youtube.com/watch?v=3FUMFARnPwY)
 
 
