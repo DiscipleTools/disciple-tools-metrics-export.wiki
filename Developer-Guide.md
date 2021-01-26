@@ -42,6 +42,22 @@ plugin-extension-template (folder)
 
 ```
 
+- The `plugin-extension-template.php` file acts as the plugin definition and auto loader. It sets the action to wait for the Metrics Export plugin to be loaded and then it loads everything in the `formats` folder. You can add one or one-hundred formats in this folder.
+
+- The `simple-metrics-export-template.php` requires only a couple changes and a new SQL query, and you can be up and running immediately with a new export. `@todo` statements are set next to each place a modification needs to be done. 
+
+```
+/**
+ * @todo 1. Rename DT_Metrics_Export_Simple_Template
+ * @todo 2. Rename $token
+ * @todo 3. Rename $label
+ * @todo 4. Replace MYSQL query in the query function
+ * @todo 5. Update required_once file name to the name of this file.
+ */
+```
+
+- The `advanced-metrics-export-template.php` requires only a couple changes and a new SQL query, and you can be up and running immediately with a new export. `@todo` statements are set next to each place a modification needs to be done. 
+
 - Comes with two examples of creating a custom export: Simple and Advanced.
 
 ## (2) Refactor the default names of classes and variables.
