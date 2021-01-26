@@ -10,11 +10,13 @@ The Metrics Export Plugin has been developed with the idea that every group or o
 
 ---
 
-## (1) Extract the starter plugin folder from this repo.
+## Locate the starter plugin
 
 - The starter plugin is the folder called `plugin-extension-template` [found in the main plugin code folder](https://github.com/DiscipleTools/disciple-tools-metrics-export/tree/master/plugin-extension-template). 
 
 - This plugin comes ready with default plugins registration and will work immediately on a Disciple.Tools system with the Metrics Export plugin installed. 
+
+## Adjust the default plugin details
 
 ```
 /**
@@ -42,12 +44,26 @@ plugin-extension-template (folder)
 
 ```
 
+## Elements included in the starter plugin
+
 - The `plugin-extension-template.php` file acts as the plugin definition and auto loader. It sets the action to wait for the Metrics Export plugin to be loaded and then it loads everything in the `formats` folder. You can add one or one-hundred formats in this folder.
+
+```
+if ( is_admin() && isset( $_GET['page'] ) && 'dt_metrics_export' === sanitize_key( wp_unslash( $_GET['page'] ) ) ) { 
+// confirm this is the admin area and the metrics plugin
+
+    add_action('dt_metrics_export_loaded', function () { // key action to load custom plugin after Metrics Plugin loads
+       // loader
+    });
+   
+}
+```
 
 - The `simple-metrics-export-template.php` requires only a couple changes and a new SQL query, and you can be up and running immediately with a new export. `@todo` statements are set next to each place a modification needs to be done. 
 
 ```
 Changes to be made to customize the simple template.
+
 /**
  * @todo 1. Rename DT_Metrics_Export_Simple_Template
  * @todo 2. Rename $token
