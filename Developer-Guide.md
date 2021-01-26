@@ -30,10 +30,15 @@ The Metrics Export Plugin has been developed with the idea that every group or o
  */
 ```
 
-- Move this folder to the wp-plugins folder on your dev server or live server
+- Once added to the `wp-plugins` folder in your Wordpress development server, or zipped and uploaded through the "Add New" plugin section, you will see two new Formats show up in the drop down of the `Metrics Export > Create Links` tab.
 
-- The plugin comes with: 
+- The `plugin-extension-template` plugin comes with: 
 ```
+plugin-extension-template (folder)
+  - plugin-extension-template.php
+     - formats (folder)
+        - simple-metrics-export-template.php
+        - advanced-metrics-export-template.php
 
 ```
 
