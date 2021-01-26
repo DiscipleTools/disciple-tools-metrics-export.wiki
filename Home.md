@@ -3,17 +3,12 @@ This plugin enables a Disciple Tools system to export telemetry data in a secure
 ---
 
 ### Using the Metrics Export Plugin
-1. [Steps for Creating a Download Link](Steps-for-Creating-a-Download-Link)
+1. [5 Steps for Creating a Download Link](Steps-for-Creating-a-Download-Link)
+1. [Video Walk-Through](Create-Download-Link-Video)
 
 ### Developing a New Export Format
 1. [Developer Guide](Developer-Guide)
 
 
----
-
-### Video Walk-through
-
-[![Alt text](https://img.youtube.com/vi/3FUMFARnPwY/maxresdefault.jpg)](https://www.youtube.com/watch?v=3FUMFARnPwY)
-[View Video](https://www.youtube.com/watch?v=3FUMFARnPwY)
 
 
