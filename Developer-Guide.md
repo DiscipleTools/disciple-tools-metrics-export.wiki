@@ -32,7 +32,7 @@ The Metrics Export Plugin has been developed with the idea that every group or o
  */
 ```
 
-- Once added to the `wp-plugins` folder in your Wordpress development server, or zipped and uploaded through the "Add New" plugin section, you will see two new Formats show up in the drop down of the `Metrics Export > Create Links` tab.
+Once added to the `wp-plugins` folder in your Wordpress development server, or zipped and uploaded through the "Add New" plugin section, you will see two new Formats show up in the drop down of the `Metrics Export > Create Links` tab.
 
 ## Folder structure of starter plugin 
 ```
