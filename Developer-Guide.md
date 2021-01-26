@@ -32,7 +32,7 @@ The Metrics Export Plugin has been developed with the idea that every group or o
 
 - Once added to the `wp-plugins` folder in your Wordpress development server, or zipped and uploaded through the "Add New" plugin section, you will see two new Formats show up in the drop down of the `Metrics Export > Create Links` tab.
 
-- The `plugin-extension-template` plugin comes with: 
+## Folder structure of starter plugin 
 ```
 plugin-extension-template (folder)
   - plugin-extension-template.php
@@ -47,6 +47,7 @@ plugin-extension-template (folder)
 - The `simple-metrics-export-template.php` requires only a couple changes and a new SQL query, and you can be up and running immediately with a new export. `@todo` statements are set next to each place a modification needs to be done. 
 
 ```
+Changes to be made to customize the simple template.
 /**
  * @todo 1. Rename DT_Metrics_Export_Simple_Template
  * @todo 2. Rename $token
@@ -58,13 +59,21 @@ plugin-extension-template (folder)
 
 - The `advanced-metrics-export-template.php` requires only a couple changes and a new SQL query, and you can be up and running immediately with a new export. `@todo` statements are set next to each place a modification needs to be done. 
 
-- Comes with two examples of creating a custom export: Simple and Advanced.
+```
+Changes needed in customizing the advanced template
+/**
+ * @todo 1. Rename DT_Advanced_Metrics_Export_Template
+ * @todo 2. Rename $token
+ * @todo 3. Rename $label
+ * @todo 4. Refactor types and labels
+ * @todo 5. Update keys and the queries they are pointing too
+ * @todo 6. Update keys and the queries they are pointing too
+ * @todo 7. Rewrite MYSQL queries
+ * @todo 8. Update required_once file name to the name of this file.
+ */
+```
 
-## (2) Refactor the default names of classes and variables.
 
-
-
-## (3) Updated the SQL statement to get the data you want.
 
 
 
