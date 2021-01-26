@@ -57,8 +57,7 @@ Changes to be made to customize the simple template.
  */
 ```
 
-- The `advanced-metrics-export-template.php` requires only a couple changes and a new SQL query, and you can be up and running immediately with a new export. `@todo` statements are set next to each place a modification needs to be done. 
-
+- The `advanced-metrics-export-template.php` requires only a couple changes and a couple new SQL query changes. The advanced example shows how to create multiple versions of data for the format type.
 ```
 Changes needed in customizing the advanced template
 /**
@@ -73,6 +72,7 @@ Changes needed in customizing the advanced template
  */
 ```
 
+- One more advanced export is possible, which has to do with specifying the location precision that is delivered by the export. No example is in place for this at the moment, but you can look at the iShare export for an example of looping through the countries and location layers for reducing precision. The use case for this is when you are distributing report information to different levels of trust. [Look at this code example](https://github.com/DiscipleTools/disciple-tools-metrics-export/blob/master/formats/csv-format-ishare.php).
 
 
 
