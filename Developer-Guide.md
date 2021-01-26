@@ -46,7 +46,9 @@ plugin-extension-template (folder)
 
 ## Elements included in the starter plugin
 
-- The `plugin-extension-template.php` file acts as the plugin definition and auto loader. It sets the action to wait for the Metrics Export plugin to be loaded and then it loads everything in the `formats` folder. You can add one or one-hundred formats in this folder.
+#### plugin-extension-template.php
+
+The `plugin-extension-template.php` file acts as the plugin definition and auto loader. It sets the action to wait for the Metrics Export plugin to be loaded and then it loads everything in the `formats` folder. You can add one or one-hundred formats in this folder.
 
 ```
 if ( is_admin() && isset( $_GET['page'] ) && 'dt_metrics_export' === sanitize_key( wp_unslash( $_GET['page'] ) ) ) { 
@@ -59,7 +61,9 @@ if ( is_admin() && isset( $_GET['page'] ) && 'dt_metrics_export' === sanitize_ke
 }
 ```
 
-- The `simple-metrics-export-template.php` requires only a couple changes and a new SQL query, and you can be up and running immediately with a new export. `@todo` statements are set next to each place a modification needs to be done. 
+#### simple-metrics-export-template.php
+
+The `simple-metrics-export-template.php` requires only a couple changes and a new SQL query, and you can be up and running immediately with a new export. `@todo` statements are set next to each place a modification needs to be done. 
 
 ```
 Changes to be made to customize the simple template.
@@ -73,7 +77,10 @@ Changes to be made to customize the simple template.
  */
 ```
 
-- The `advanced-metrics-export-template.php` requires only a couple changes and a couple new SQL query changes. The advanced example shows how to create multiple versions of data for the format type.
+#### advanced-metrics-export-template.php
+
+The `advanced-metrics-export-template.php` requires only a couple changes and a couple new SQL query changes. The advanced example shows how to create multiple versions of data for the format type.
+
 ```
 Changes needed in customizing the advanced template
 /**
@@ -88,7 +95,10 @@ Changes needed in customizing the advanced template
  */
 ```
 
-- One more advanced export is possible, which has to do with specifying the location precision that is delivered by the export. No example is in place for this at the moment, but you can look at the iShare export for an example of looping through the countries and location layers for reducing precision. The use case for this is when you are distributing report information to different levels of trust. [Look at this code example](https://github.com/DiscipleTools/disciple-tools-metrics-export/blob/master/formats/csv-format-ishare.php).
+#### Advanced Locations (bonus)
+One more advanced export is possible, which has to do with specifying the location precision that is delivered by the export. No example is in place for this at the moment, but you can look at the iShare export for an example of looping through the countries and location layers for reducing precision. 
+
+The use case for this is when you are distributing report information to different levels of trust. [Look at this code example](https://github.com/DiscipleTools/disciple-tools-metrics-export/blob/master/formats/csv-format-ishare.php).
 
 
 
