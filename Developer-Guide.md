@@ -1,21 +1,15 @@
-## Overview
+The Metrics Export Plugin has been developed with the idea that every group or organization might need different data exported beyond the default data that comes with the plugin. So a starter plugin with instructions is included with @todo notes in the code to help with your first extension. 
 
-[View the example code](https://github.com/DiscipleTools/disciple-tools-metrics-export/blob/master/samples/format-plugin-template.php)
+### Find the starter plugin code
+
+- Comes with two examples of creating a custom export: Simple and Advanced.
 
 
-## Code Examples
+### Step By Step
 
-1. Download the example code file.
-1. Define the plugin title above.
-1. Refactor the classes.
-2. Change $token
-3. Change $label
-4. Modify locations levels and types to what you will support
-5. Match queries to formats you have defined
-6. Set columns
+1. Extract the starter folder.
+1. Refactor the default names of classes and variables. 
+1. Updated the SQL statement to get the data you want.
 
-```
-public $token = 'contacts_list';
-public $label = 'Contacts List';
-```
+Done!
 
