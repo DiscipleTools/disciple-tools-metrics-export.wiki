@@ -14,7 +14,7 @@ The Metrics Export Plugin has been developed with the idea that every group or o
 
 - The starter plugin is the folder called `plugin-extension-template` [found in the main plugin code folder](https://github.com/DiscipleTools/disciple-tools-metrics-export/tree/master/plugin-extension-template). 
 
-- This plugin comes ready with default plugins registration and will work immediately on a Disciple.Tools system with the Metrics Export plugin installed. 
+- Add the folder to the `/wp-content/plugins/` folder on Wordpress, and it will add two new format types to the dropdown in the Metrics Export plugin. 
 
 ## Default plugin meta data
 
