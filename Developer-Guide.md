@@ -16,7 +16,7 @@ The Metrics Export Plugin has been developed with the idea that every group or o
 
 - This plugin comes ready with default plugins registration and will work immediately on a Disciple.Tools system with the Metrics Export plugin installed. 
 
-## Adjust the default plugin details
+## Default plugin meta data
 
 ```
 /**
